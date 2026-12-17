@@ -1,43 +1,164 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
 <meta name="theme-color" content="#f7f6f2">
 <meta name="description" content="Mishal Saleem — self-taught video editor and creative from Kerala, India.">
+
 <title>Mishal Saleem | Video Editor</title>
-<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
 <link rel="stylesheet" href="style.css">
+
+<style>
+/* Updated simple portfolio section */
+
+.work-section-heading {
+  margin-bottom: 30px;
+}
+
+.work-section-heading h2 {
+  font-family: 'Manrope', sans-serif;
+  font-size: clamp(34px, 5vw, 52px);
+  font-weight: 800;
+  letter-spacing: -2px;
+  margin: 0;
+  color: #222;
+}
+
+.work-section-heading h2 span {
+  color: #71836f;
+}
+
+.simple-video-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 24px;
+}
+
+.simple-video {
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  overflow: hidden;
+  border-radius: 10px;
+  background: #e8e8e3;
+}
+
+.simple-video iframe {
+  width: 100%;
+  height: 100%;
+  border: none;
+  display: block;
+}
+
+@media (max-width: 700px) {
+  .simple-video-grid {
+    grid-template-columns: 1fr;
+    gap: 18px;
+  }
+}
+</style>
 </head>
+
 <body>
+
 <header class="header">
   <a class="logo" href="#home">Mishal<span>.</span></a>
+
   <button class="menu-toggle" id="menuToggle" aria-label="Open menu" aria-expanded="false">☰</button>
-  <nav id="mainNav"><a href="#home">Home</a><a href="#work">My work</a><a href="#about">About me</a><a class="nav-cta" href="#contact">Contact me ↗</a></nav>
+
+  <nav id="mainNav">
+    <a href="#home">Home</a>
+    <a href="#work">My work</a>
+    <a href="#about">About me</a>
+    <a class="nav-cta" href="#contact">Contact me ↗</a>
+  </nav>
 </header>
+
 <main>
+
+<!-- INTRODUCTION -->
+
 <section class="intro section" id="home">
+
   <div class="portrait-wrap">
-    <img class="portrait" src="assets/mishal.JPG" alt="Portrait of Mishal Saleem" onerror="this.style.display='none';document.getElementById('photoFallback').style.display='flex';">
-    <div class="photo-fallback" id="photoFallback"><span class="fallback-initials">MS</span><span>Add your photo</span><small>Upload it as assets/mishal.jpg</small></div>
-    <div class="photo-caption"><span class="online-dot"></span> VIDEO EDITOR · KERALA, INDIA</div>
+    <img class="portrait" src="assets/mishal.jpg" alt="Portrait of Mishal Saleem"
+    onerror="this.style.display='none';document.getElementById('photoFallback').style.display='flex';">
+
+    <div class="photo-fallback" id="photoFallback">
+      <span class="fallback-initials">MS</span>
+      <span>Add your photo</span>
+      <small>Upload it as assets/mishal.JPG</small>
+    </div>
+
+    <div class="photo-caption">
+      <span class="online-dot"></span>
+      VIDEO EDITOR · KERALA, INDIA
+    </div>
   </div>
+
   <div class="intro-copy">
+
     <p class="kicker">A LITTLE INTRODUCTION</p>
+
     <h1>Hey, I'm <span>Mishal!</span> 👋</h1>
-    <p class="intro-lead">A passionate, self-taught Video Editor & Videographer, skilled in both PC and mobile editing.</p>
-    <p>I started with curiosity, learned everything on my own, and built the confidence to take on almost any editing challenge.</p>
-    <p>Most of my work has been with influencers and YouTubers, so I can't showcase everything here. What you're seeing is just <strong>10% of my actual work!</strong></p>
-    <p>I believe in giving my best to every project. Don't judge me by my portfolio alone. Give me an opportunity, and let my work speak for itself.</p>
-    <p class="thank-you">Thank you for being here! <span>❤️</span></p>
-    <div class="intro-buttons"><a class="btn primary" href="#work">See my work <span>↓</span></a><a class="simple-link" href="#contact">Let's talk ↗</a></div>
-    <div class="quick-facts"><div><strong>4+ years</strong><small>Editing experience</small></div><div><strong>PC + Mobile</strong><small>Editing workflow</small></div><div><strong>Self-taught</strong><small>Always learning</small></div></div>
+
+    <p class="intro-lead">
+      A passionate, self-taught Video Editor & Videographer, skilled in both PC and mobile editing.
+    </p>
+
+    <p>
+      I started with curiosity, learned everything on my own, and built the confidence to take on almost any editing challenge.
+    </p>
+
+    <p>
+      Most of my work has been with influencers and YouTubers, so I can't showcase everything here. What you're seeing is just <strong>10% of my actual work!</strong>
+    </p>
+
+    <p>
+      I believe in giving my best to every project. Don't judge me by my portfolio alone. Give me an opportunity, and let my work speak for itself.
+    </p>
+
+    <p class="thank-you">
+      Thank you for being here! <span>❤️</span>
+    </p>
+
+    <div class="intro-buttons">
+      <a class="btn primary" href="#work">See my work <span>↓</span></a>
+      <a class="simple-link" href="#contact">Let's talk ↗</a>
+    </div>
+
+    <div class="quick-facts">
+      <div>
+        <strong>4+ years</strong>
+        <small>Editing experience</small>
+      </div>
+
+      <div>
+        <strong>PC + Mobile</strong>
+        <small>Editing workflow</small>
+      </div>
+
+      <div>
+        <strong>Self-taught</strong>
+        <small>Always learning</small>
+      </div>
+    </div>
+
   </div>
 </section>
 
+
+<!-- MY WORK -->
+
 <section class="work section" id="work">
 
-  <div class="simple-work-heading">
+  <div class="work-section-heading">
     <h2>Some of my <span>works.</span></h2>
   </div>
 
@@ -47,7 +168,7 @@
     <div class="simple-video">
       <iframe
         src="https://drive.google.com/file/d/1mnC6D1F3_CM7GSpx_YmRDwPCjIO2slpJ/preview"
-        title="My video work 1"
+        title="Video work 1"
         allow="autoplay"
         allowfullscreen
         loading="lazy">
@@ -57,8 +178,8 @@
     <!-- VIDEO 2 -->
     <div class="simple-video">
       <iframe
-        src="PASTE_VIDEO_2_LINK_HERE"
-        title="My video work 2"
+        src="PASTE_VIDEO_2_EMBED_LINK_HERE"
+        title="Video work 2"
         allowfullscreen
         loading="lazy">
       </iframe>
@@ -67,8 +188,8 @@
     <!-- VIDEO 3 -->
     <div class="simple-video">
       <iframe
-        src="PASTE_VIDEO_3_LINK_HERE"
-        title="My video work 3"
+        src="PASTE_VIDEO_3_EMBED_LINK_HERE"
+        title="Video work 3"
         allowfullscreen
         loading="lazy">
       </iframe>
@@ -77,8 +198,8 @@
     <!-- VIDEO 4 -->
     <div class="simple-video">
       <iframe
-        src="PASTE_VIDEO_4_LINK_HERE"
-        title="My video work 4"
+        src="PASTE_VIDEO_4_EMBED_LINK_HERE"
+        title="Video work 4"
         allowfullscreen
         loading="lazy">
       </iframe>
@@ -88,9 +209,77 @@
 
 </section>
 
-<section class="about section" id="about"><div class="about-inner"><p class="kicker">A BIT MORE ABOUT MY WORK</p><h2>Curiosity got me started.<br><span>Practice keeps me going.</span></h2><p>I enjoy finding the right rhythm for a video — choosing the moments, music, transitions and details that make the final edit feel right. Whether it's a short reel or a longer video, I give every project my attention.</p><div class="skills"><span>Video editing</span><span>PC & mobile editing</span><span>Social media content</span><span>Storytelling</span><span>Color & sound</span><span>Creator videos</span></div></div></section>
-<section class="contact section" id="contact"><p class="kicker">HAVE SOMETHING IN MIND?</p><h2>Let's create<br><span>something together.</span></h2><p>Have a project, an opportunity, or just want to say hello? Feel free to reach out.</p><div class="contact-buttons"><a class="btn primary" href="mailto:mishalsaleem567@gmail.com">Email me ↗</a><a class="btn secondary" href="https://wa.me/918848860167" target="_blank" rel="noopener">WhatsApp ↗</a></div></section>
+
+<!-- ABOUT ME -->
+
+<section class="about section" id="about">
+
+  <div class="about-inner">
+
+    <p class="kicker">A BIT MORE ABOUT MY WORK</p>
+
+    <h2>
+      Curiosity got me started.<br>
+      <span>Practice keeps me going.</span>
+    </h2>
+
+    <p>
+      I enjoy finding the right rhythm for a video — choosing the moments, music, transitions and details that make the final edit feel right. Whether it's a short reel or a longer video, I give every project my attention.
+    </p>
+
+    <div class="skills">
+      <span>Video editing</span>
+      <span>PC & mobile editing</span>
+      <span>Social media content</span>
+      <span>Storytelling</span>
+      <span>Color & sound</span>
+      <span>Creator videos</span>
+    </div>
+
+  </div>
+
+</section>
+
+
+<!-- CONTACT -->
+
+<section class="contact section" id="contact">
+
+  <p class="kicker">HAVE SOMETHING IN MIND?</p>
+
+  <h2>
+    Let's create<br>
+    <span>something together.</span>
+  </h2>
+
+  <p>
+    Have a project, an opportunity, or just want to say hello? Feel free to reach out.
+  </p>
+
+  <div class="contact-buttons">
+    <a class="btn primary" href="mailto:mishalsaleem567@gmail.com">Email me ↗</a>
+
+    <a class="btn secondary" href="https://wa.me/918848860167" target="_blank" rel="noopener">WhatsApp ↗</a>
+  </div>
+
+</section>
+
 </main>
-<footer class="footer"><a class="logo" href="#home">Mishal<span>.</span></a><p>© <span id="year"></span> Mishal Saleem. Thank you for visiting.</p><a href="#home">Back to top ↑</a></footer>
+
+
+<!-- FOOTER -->
+
+<footer class="footer">
+
+  <a class="logo" href="#home">Mishal<span>.</span></a>
+
+  <p>© <span id="year"></span> Mishal Saleem. Thank you for visiting.</p>
+
+  <a href="#home">Back to top ↑</a>
+
+</footer>
+
 <script src="script.js"></script>
-</body></html>
+
+</body>
+</html>
