@@ -1,137 +1,55 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="theme-color" content="#090a0d">
-  <meta name="description" content="Mishal Saleem — Video Editor & Creative. Selected work in wedding films, social media reels and brand content.">
-  <title>Mishal Saleem — Video Editor & Creative</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="style.css">
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#f7f6f2">
+<meta name="description" content="Mishal Saleem — self-taught video editor and creative from Kerala, India.">
+<title>Mishal Saleem | Video Editor</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <div class="noise" aria-hidden="true"></div>
-  <header class="site-header">
-    <a class="brand" href="#home" aria-label="Mishal Saleem home">MISHAL<span>.</span></a>
-    <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation" aria-expanded="false">☰</button>
-    <nav id="mainNav">
-      <a href="#work">Work</a>
-      <a href="#about">About</a>
-      <a href="#services">Services</a>
-      <a class="nav-contact" href="#contact">Let's talk <span>↗</span></a>
-    </nav>
-  </header>
-
-  <main>
-    <section class="hero section-wrap" id="home">
-      <div class="hero-copy">
-        <p class="eyebrow"><span class="status-dot"></span> VIDEO EDITOR <i>•</i> CONTENT CREATIVE</p>
-        <h1>Ideas into<br><span class="outline">visual stories.</span></h1>
-        <p class="hero-intro">I’m Mishal Saleem — a video editor focused on creating engaging, story-driven content for brands, creators and people.</p>
-        <div class="hero-actions">
-          <a class="button button-light" href="#work">Explore my work <span>↘</span></a>
-          <a class="text-link" href="#contact">Get in touch <span>↗</span></a>
-        </div>
-        <div class="hero-meta">
-          <div><strong>4+ Years</strong><span>Editing experience</span></div>
-          <div><strong>Kerala, India</strong><span>Available for projects</span></div>
-        </div>
-      </div>
-      <div class="hero-art">
-        <div class="hero-frame">
-          <div class="frame-top"><span>CREATIVE / 001</span><span>2026</span></div>
-          <div class="play-mark">▶</div>
-          <div class="frame-bottom"><span>STORYTELLING IN MOTION</span><span>MS—01</span></div>
-        </div>
-        <div class="floating-note">EDIT<br>WITH<br><b>INTENT.</b></div>
-        <div class="hero-cross cross-one">✳</div>
-        <div class="hero-cross cross-two">✳</div>
-      </div>
-      <div class="scroll-cue"><span></span> SCROLL TO EXPLORE</div>
-    </section>
-
-    <section class="work-section section-wrap" id="work">
-      <div class="section-heading">
-        <div><p class="eyebrow">01 / SELECTED WORK</p><h2>Featured <span>projects.</span></h2></div>
-        <p class="section-note">A collection of edits, stories and visual experiments. More work will be added soon.</p>
-      </div>
-      <div class="filter-row" role="group" aria-label="Filter projects">
-        <button class="filter active" data-filter="all">All work <span>04</span></button>
-        <button class="filter" data-filter="reels">Social reels</button>
-        <button class="filter" data-filter="wedding">Wedding</button>
-        <button class="filter" data-filter="commercial">Commercial</button>
-      </div>
-      <div class="project-grid" id="projectGrid">
-        <article class="project-card project-large" data-category="wedding">
-         <div class="project-visual visual-wedding">
-  <iframe
-    class="project-video"
-    src="https://drive.google.com/file/d/1mnC6D1F3_CM7GSpx_YmRDwPCjIO2slpJ/preview"
-    title="Wedding Film"
-    allowfullscreen>
-  </iframe>
-</div>
-          <div class="project-info"><div><h3>Wedding Stories</h3><p>Wedding film · Highlight edit</p></div><span class="project-arrow">↗</span></div>
-        </article>
-        <article class="project-card" data-category="reels">
-          <div class="project-visual visual-reels"><span class="visual-index">02 / SOCIAL REELS</span><div class="visual-bars"><i></i><i></i><i></i><i></i><i></i></div><span class="placeholder-label">YOUR VIDEO PREVIEW</span><button class="preview-button" data-project="Social Media Reels">Preview slot <span>↗</span></button></div>
-          <div class="project-info"><div><h3>Social in Motion</h3><p>Instagram reels · Short-form</p></div><span class="project-arrow">↗</span></div>
-        </article>
-        <article class="project-card" data-category="commercial">
-          <div class="project-visual visual-commercial"><span class="visual-index">03 / BRAND CONTENT</span><div class="commercial-type">MAKE<br>IT <em>MATTER.</em></div><span class="placeholder-label">YOUR VIDEO PREVIEW</span><button class="preview-button" data-project="Brand Commercial">Preview slot <span>↗</span></button></div>
-          <div class="project-info"><div><h3>Brand & Business</h3><p>Promotional · Commercial edit</p></div><span class="project-arrow">↗</span></div>
-        </article>
-        <article class="project-card" data-category="reels">
-          <div class="project-visual visual-cinematic"><span class="visual-index">04 / CINEMATIC</span><div class="cinema-circle"></div><span class="placeholder-label">YOUR VIDEO PREVIEW</span><button class="preview-button" data-project="Cinematic Edit">Preview slot <span>↗</span></button></div>
-          <div class="project-info"><div><h3>Cinematic Cuts</h3><p>Color · Sound · Story</p></div><span class="project-arrow">↗</span></div>
-        </article>
-      </div>
-      <p class="editing-tip"><span>✳</span> These are editable project placeholders. Add your own video links and thumbnails in <code>script.js</code> when you're ready.</p>
-    </section>
-
-    <section class="about-section" id="about">
-      <div class="section-wrap about-layout">
-        <div><p class="eyebrow">02 / A LITTLE ABOUT ME</p><h2>Good edits do<br>more than <span>look good.</span></h2></div>
-        <div class="about-copy">
-          <p class="about-lead">They make people feel something, understand something, or remember something.</p>
-          <p>I’m Mishal, a video editor and content creative from Kerala, India. With 4+ years of editing experience, I work across short-form content, wedding edits and promotional videos — bringing together pacing, music, visuals and story.</p>
-          <div class="skill-list"><span>Video editing</span><span>Social media content</span><span>Storytelling</span><span>Color & sound</span><span>Content creation</span></div>
-        </div>
-      </div>
-    </section>
-
-    <section class="services-section section-wrap" id="services">
-      <div class="section-heading"><div><p class="eyebrow">03 / WHAT I DO</p><h2>Creative <span>services.</span></h2></div><p class="section-note">Flexible editing support for different formats, platforms and stories.</p></div>
-      <div class="service-list">
-        <div class="service-item"><span class="service-number">01</span><h3>Social Media Reels</h3><p>Short-form edits designed to hold attention.</p><span class="service-plus">↗</span></div>
-        <div class="service-item"><span class="service-number">02</span><h3>Wedding Films</h3><p>Highlights and memorable moments, thoughtfully cut.</p><span class="service-plus">↗</span></div>
-        <div class="service-item"><span class="service-number">03</span><h3>Brand & Promotional Videos</h3><p>Visual content that communicates your brand.</p><span class="service-plus">↗</span></div>
-        <div class="service-item"><span class="service-number">04</span><h3>Content Editing</h3><p>Creator videos, event edits and digital content.</p><span class="service-plus">↗</span></div>
-      </div>
-    </section>
-
-    <section class="contact-section section-wrap" id="contact">
-      <p class="eyebrow">04 / HAVE A PROJECT?</p>
-      <h2>Let's make<br>something <span>meaningful.</span></h2>
-      <p class="contact-intro">Have a project in mind or looking for a video editor? I'd love to hear from you.</p>
-      <div class="contact-actions">
-        <!-- Replace the sample contact details below with your own before publishing. -->
-        <a class="button button-light" href="mailto:mishalsaleem567@gmail.com">Email me <span>↗</span></a>
-        <a class="button button-outline" href="https://wa.me/918848860167" target="_blank" rel="noopener">WhatsApp <span>↗</span></a>
-      </div>
-      <p class="contact-small">Kerala, India · Available for freelance & full-time opportunities</p>
-    </section>
-  </main>
-
-  <footer class="site-footer section-wrap">
-    <a class="brand" href="#home">MISHAL<span>.</span></a>
-    <p>© <span id="year"></span> Mishal Saleem. Made with intention.</p>
-    <a href="#home" class="back-top">BACK TO TOP ↑</a>
-  </footer>
-
-  <div class="toast" id="toast" role="status" aria-live="polite"></div>
-  <script src="script.js"></script>
-</body>
-</html>
+<header class="header">
+  <a class="logo" href="#home">Mishal<span>.</span></a>
+  <button class="menu-toggle" id="menuToggle" aria-label="Open menu" aria-expanded="false">☰</button>
+  <nav id="mainNav"><a href="#home">Home</a><a href="#work">My work</a><a href="#about">About me</a><a class="nav-cta" href="#contact">Contact me ↗</a></nav>
+</header>
+<main>
+<section class="intro section" id="home">
+  <div class="portrait-wrap">
+    <img class="portrait" src="assets/mishal.jpg" alt="Portrait of Mishal Saleem" onerror="this.style.display='none';document.getElementById('photoFallback').style.display='flex';">
+    <div class="photo-fallback" id="photoFallback"><span class="fallback-initials">MS</span><span>Add your photo</span><small>Upload it as assets/mishal.jpg</small></div>
+    <div class="photo-caption"><span class="online-dot"></span> VIDEO EDITOR · KERALA, INDIA</div>
+  </div>
+  <div class="intro-copy">
+    <p class="kicker">A LITTLE INTRODUCTION</p>
+    <h1>Hey, I'm <span>Mishal!</span> 👋</h1>
+    <p class="intro-lead">A passionate, self-taught video editor, skilled in both PC and mobile editing.</p>
+    <p>I started with curiosity, learned everything on my own, and built the confidence to take on almost any editing challenge.</p>
+    <p>Most of my work has been with influencers and YouTubers, so I can't showcase everything here. What you're seeing is just <strong>10% of my actual work!</strong></p>
+    <p>I believe in giving my best to every project. Don't judge me by my portfolio alone. Give me an opportunity, and let my work speak for itself.</p>
+    <p class="thank-you">Thank you for being here! <span>❤️</span></p>
+    <div class="intro-buttons"><a class="btn primary" href="#work">See my work <span>↓</span></a><a class="simple-link" href="#contact">Let's talk ↗</a></div>
+    <div class="quick-facts"><div><strong>4+ years</strong><small>Editing experience</small></div><div><strong>PC + Mobile</strong><small>Editing workflow</small></div><div><strong>Self-taught</strong><small>Always learning</small></div></div>
+  </div>
+</section>
+<section class="work section" id="work">
+  <div class="section-title"><div><p class="kicker">A FEW THINGS I'VE MADE</p><h2>My selected <span>work.</span></h2></div><p>Some projects I'm able to share here. I'll keep adding more over time.</p></div>
+  <div class="filters" aria-label="Filter projects"><button class="filter active" data-filter="all">All work</button><button class="filter" data-filter="wedding">Wedding</button><button class="filter" data-filter="reels">Reels</button><button class="filter" data-filter="commercial">Commercial</button></div>
+  <div class="work-grid" id="projectGrid">
+    <article class="work-card" data-category="wedding">
+      <div class="video-frame"><iframe class="project-video" src="https://drive.google.com/file/d/1mnC6D1F3_CM7GSpx_YmRDwPCjIO2slpJ/preview" title="Wedding film by Mishal Saleem" allow="autoplay" allowfullscreen loading="lazy"></iframe></div>
+      <div class="work-meta"><div><h3>Wedding Stories</h3><p>Wedding film · Highlight edit</p></div><span>01</span></div>
+    </article>
+    <article class="work-card coming-soon" data-category="reels"><div class="work-placeholder reels-placeholder"><span>02 / SOCIAL REELS</span><b>Short stories.<br>Big feelings.</b><small>YOUR NEXT PROJECT GOES HERE</small></div><div class="work-meta"><div><h3>Social Media Reels</h3><p>Instagram · Creator content</p></div><span>02</span></div></article>
+    <article class="work-card coming-soon" data-category="commercial"><div class="work-placeholder commercial-placeholder"><span>03 / COMMERCIAL</span><b>Made to<br>make an impact.</b><small>YOUR NEXT PROJECT GOES HERE</small></div><div class="work-meta"><div><h3>Brand & Business</h3><p>Promotional · Commercial edits</p></div><span>03</span></div></article>
+  </div>
+  <p class="work-note">More of my work is available on request. Some client projects are private, so I can't display everything publicly.</p>
+</section>
+<section class="about section" id="about"><div class="about-inner"><p class="kicker">A BIT MORE ABOUT MY WORK</p><h2>Curiosity got me started.<br><span>Practice keeps me going.</span></h2><p>I enjoy finding the right rhythm for a video — choosing the moments, music, transitions and details that make the final edit feel right. Whether it's a short reel or a longer video, I give every project my attention.</p><div class="skills"><span>Video editing</span><span>PC & mobile editing</span><span>Social media content</span><span>Storytelling</span><span>Color & sound</span><span>Creator videos</span></div></div></section>
+<section class="contact section" id="contact"><p class="kicker">HAVE SOMETHING IN MIND?</p><h2>Let's create<br><span>something together.</span></h2><p>Have a project, an opportunity, or just want to say hello? Feel free to reach out.</p><div class="contact-buttons"><a class="btn primary" href="mailto:mishalsaleem567@gmail.com">Email me ↗</a><a class="btn secondary" href="https://wa.me/918848860167" target="_blank" rel="noopener">WhatsApp ↗</a></div></section>
+</main>
+<footer class="footer"><a class="logo" href="#home">Mishal<span>.</span></a><p>© <span id="year"></span> Mishal Saleem. Thank you for visiting.</p><a href="#home">Back to top ↑</a></footer>
+<script src="script.js"></script>
+</body></html>
